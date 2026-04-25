@@ -1,0 +1,18 @@
+                        -HD:\old_D\20210719\projects\AProject\react-native-usbcamera\android\libnative\src\main\cpp
+-DCMAKE_SYSTEM_NAME=Android
+-DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+-DCMAKE_SYSTEM_VERSION=24
+-DANDROID_PLATFORM=android-24
+-DANDROID_ABI=armeabi-v7a
+-DCMAKE_ANDROID_ARCH_ABI=armeabi-v7a
+-DANDROID_NDK=D:\old_C\Users\xx\AppData\Local\Android\Sdk\ndk\27.0.12077973
+-DCMAKE_ANDROID_NDK=D:\old_C\Users\xx\AppData\Local\Android\Sdk\ndk\27.0.12077973
+-DCMAKE_TOOLCHAIN_FILE=D:\old_C\Users\xx\AppData\Local\Android\Sdk\ndk\27.0.12077973\build\cmake\android.toolchain.cmake
+-DCMAKE_MAKE_PROGRAM=D:\old_C\Users\xx\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe
+-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=D:\old_D\20210719\projects\AProject\react-native-usbcamera\android\libnative\build\intermediates\cxx\Debug\6g5l1p2x\obj\armeabi-v7a
+-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=D:\old_D\20210719\projects\AProject\react-native-usbcamera\android\libnative\build\intermediates\cxx\Debug\6g5l1p2x\obj\armeabi-v7a
+-DCMAKE_BUILD_TYPE=Debug
+-BD:\old_D\20210719\projects\AProject\react-native-usbcamera\android\libnative\.cxx\Debug\6g5l1p2x\armeabi-v7a
+-GNinja
+                        Build command args: []
+                        Version: 2

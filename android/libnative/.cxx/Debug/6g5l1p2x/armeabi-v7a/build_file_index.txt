@@ -1,0 +1,1 @@
+D:\old_D\20210719\projects\AProject\react-native-usbcamera\android\libnative\src\main\cpp\CMakeLists.txt

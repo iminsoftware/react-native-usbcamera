@@ -1,0 +1,43 @@
+{
+  "name": "react-native-usbcamera",
+  "version": "0.0.1",
+  "description": "React Native plugin for Android UVC (USB Video Class) camera preview, capture, recording and OpenGL rendering. Based on AndroidUSBCamera (AUSBC).",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "react-native",
+    "android",
+    "usb",
+    "uvc",
+    "camera",
+    "hardware"
+  ],
+  "author": "iMin Technology <dev@imin.sg> (https://github.com/iminsoftware)",
+  "license": "BSD-3-Clause",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iminsoftware/react-native-usbcamera"
+  },
+  "homepage": "https://github.com/iminsoftware/react-native-usbcamera",
+  "react-native": {
+    "android": {
+      "packageImportPath": "import com.jiangdg.usbcamera.UsbCameraPackage;",
+      "packageInstance": "new UsbCameraPackage()"
+    }
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-native": "^0.72.0",
+    "react": "^18.2.0",
+    "react-native": "^0.73.0",
+    "typescript": "^5.0.0"
+  }
+}

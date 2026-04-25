@@ -1,0 +1,5 @@
+rootProject.name = 'react-native-usbcamera'
+
+include ':libausbc'
+include ':libnative'
+include ':libuvc'

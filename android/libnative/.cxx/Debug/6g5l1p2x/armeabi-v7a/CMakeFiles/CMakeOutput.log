@@ -1,0 +1,44 @@
+The target system is: Android - 1 - armv7-a
+The host system is: Windows - 10.0.19045 - AMD64
+Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+Compiler: D:/old_C/Users/xx/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/bin/clang.exe 
+Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-march=armv7-a;-mthumb;-Wformat;-Werror=format-security;
+Id flags: -c;--target=armv7-none-linux-androideabi24 
+
+The output was:
+0
+
+
+Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+
+The C compiler identification is Clang, found in "D:/old_D/20210719/projects/AProject/react-native-usbcamera/android/libnative/.cxx/Debug/6g5l1p2x/armeabi-v7a/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdC/CMakeCCompilerId.o"
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+Compiler: D:/old_C/Users/xx/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe 
+Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-march=armv7-a;-mthumb;-Wformat;-Werror=format-security;;
+Id flags: -c;--target=armv7-none-linux-androideabi24 
+
+The output was:
+0
+
+
+Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.o"
+
+The CXX compiler identification is Clang, found in "D:/old_D/20210719/projects/AProject/react-native-usbcamera/android/libnative/.cxx/Debug/6g5l1p2x/armeabi-v7a/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdCXX/CMakeCXXCompilerId.o"
+
+Determining if the C compiler works passed with the following output:
+Change Dir: D:/old_D/20210719/projects/AProject/react-native-usbcamera/android/libnative/.cxx/Debug/6g5l1p2x/armeabi-v7a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:\old_C\Users\xx\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_f0f48 && [1/2] Building C object CMakeFiles/cmTC_f0f48.dir/testCCompiler.c.o
+[2/2] Linking C executable cmTC_f0f48
+
+
+
+Determining if the CXX compiler works passed with the following output:
+Change Dir: D:/old_D/20210719/projects/AProject/react-native-usbcamera/android/libnative/.cxx/Debug/6g5l1p2x/armeabi-v7a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:\old_C\Users\xx\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_e3620 && [1/2] Building CXX object CMakeFiles/cmTC_e3620.dir/testCXXCompiler.cxx.o
+[2/2] Linking CXX executable cmTC_e3620
+
+
+

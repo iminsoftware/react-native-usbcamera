@@ -1,0 +1,3 @@
+D:/old_D/20210719/projects/AProject/react-native-usbcamera/android/libnative/.cxx/Debug/6g5l1p2x/armeabi-v7a/CMakeFiles/nativelib.dir
+D:/old_D/20210719/projects/AProject/react-native-usbcamera/android/libnative/.cxx/Debug/6g5l1p2x/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/old_D/20210719/projects/AProject/react-native-usbcamera/android/libnative/.cxx/Debug/6g5l1p2x/armeabi-v7a/CMakeFiles/rebuild_cache.dir
