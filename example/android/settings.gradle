@@ -1,0 +1,16 @@
+rootProject.name = 'UsbCameraExample'
+apply from: file("../node_modules/@react-native-community/cli-platform-android/native_modules.gradle"); applyNativeModulesSettingsGradle(settings)
+include ':app'
+includeBuild('../node_modules/@react-native/gradle-plugin')
+
+// USB Camera native libraries
+def pluginDir = new File(rootProject.projectDir, '../../android').absolutePath
+
+include ':libausbc'
+project(':libausbc').projectDir = new File(pluginDir, 'libausbc')
+
+include ':libnative'
+project(':libnative').projectDir = new File(pluginDir, 'libnative')
+
+include ':libuvc'
+project(':libuvc').projectDir = new File(pluginDir, 'libuvc')
